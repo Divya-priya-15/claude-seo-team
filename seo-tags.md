@@ -655,6 +655,8 @@ Example label: `Image 14: App integrations` — where "App integrations" is the 
 
 ### Twitter Card
 
+**IMPORTANT:** All five tags below are required on every page. Do NOT omit `twitter:url` — it must always match the canonical URL.
+
 ```html
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:url" content="[CANONICAL URL]"/>
