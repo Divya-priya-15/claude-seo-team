@@ -743,6 +743,8 @@ Example structure:
 - `author` — `@type: Person` with the author name from the content (if no author specified, use Organization)
 - `reviewedBy` — `@type: Person` with reviewer name (if specified in content)
 - `publisher` — reference Organization by @id
+- `datePublished` — the original publication date in ISO 8601 format (e.g., `"2026-08-13"`). ONLY include if the published date is visually displayed on the page. If no published date is shown, omit this field.
+- `dateModified` — the most recent update date in ISO 8601 format (e.g., `"2026-08-13"`). ONLY include if an updated/modified date is visually displayed on the page. If no modified date is shown, omit this field.
 - `keywords` — array of 10-15 related keywords (from target keyword + Ahrefs related terms)
 - `about` — array of Thing entities with `name` and `sameAs` (Wikipedia URLs) for key topics. Choose 5-10 core entities BUT only include terms that are directly relevant to the product and its features/capabilities. Do NOT include generic or tangential terms just because they appear in the content. Each entity must pass the test: "Is this a core concept the product actually addresses?" If not, omit it.
 - `mainEntityOfPage` — the canonical URL
@@ -887,7 +889,7 @@ Review the content document for common on-page SEO issues and flag them:
 
 ## Notes for Marketing/Web Team
 
-- **datePublished / dateModified:** Only included in schema if dates are visually displayed on the page. If you add a visible published/updated date to the page, add the corresponding fields to the schema. If no dates are shown, do not add them.
+- **datePublished / dateModified:** Only included in schema (WebPage, Article, TechArticle) if dates are visually displayed on the page. If you add a visible published/updated date to the page, add the corresponding fields to the schema in ISO 8601 format (e.g., `"2026-08-13"`). If no dates are shown, do not add them.
 - **aggregateRating in schema:** Only included if the rating is visually displayed on the page. If removed from the page design, remove from schema — including it without showing it can mislead Google.
 - **og:image / twitter:image:** Update the image URL once the final banner image filename is confirmed.
 - **FAQ schema:** Only included because FAQ section exists in the content. If FAQ is removed, remove the FAQPage schema block.
